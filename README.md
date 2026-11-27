@@ -178,3 +178,15 @@ This project is private and intended exclusively for **Alpha Kappa Rho — Socia
 
 *Developed by **ZETICUZ** for the SWS Skeptrons Chapter — Alpha Kappa Rho, Region VII*
 *"Truth Conquers All" — Alpha Kappa Rho • Est. August 8, 1973*
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/sws-website&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/sws-website&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/sws-website&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/sws-website&type=Date" />
+ </picture>
+</a>
